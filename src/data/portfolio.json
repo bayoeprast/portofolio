@@ -1,14 +1,14 @@
 {
   "profile": {
-    "name": "[DUMMY] Nama Kamu",
-    "headline": "[DUMMY] Frontend Developer",
-    "bio": "[DUMMY] Ringkasan profil singkat yang akan menggambarkan keahlian dan nilai yang bisa diberikan.",
-    "photo": "/photo-dummy.svg",
-    "email": "dummy@example.com",
+    "name": "Ananda Bayu Prastyo",
+    "headline": "Telecommunication Engineering",
+    "bio": "Telecommunication Eng. Student\nDigital Systems & Hardware Simulation Enthusiast.\nFocused on Logic Gates & Sensor Integration. \nTools: Proteus & Multisim",
+    "photo": "/uploads/IMG-20251128-WA0019(1).jpg",
+    "email": "anandabayuprastyo@gmail.com",
     "links": [
       {
         "label": "LinkedIn",
-        "url": "https://www.linkedin.com/"
+        "url": "https://www.linkedin.com/in/bayoeprast"
       },
       {
         "label": "GitHub",
@@ -16,8 +16,8 @@
       }
     ],
     "cv": "/cv.pdf",
-    "whatsapp": "https://wa.me/6281234567890",
-    "openToWork": true
+    "whatsapp": "https://wa.me/6283122840977",
+    "openToWork": false
   },
   "skills": [
     "HTML",
