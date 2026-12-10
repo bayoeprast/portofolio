@@ -4,18 +4,22 @@ const { profile, skills } = portfolio;
 
 function About() {
   return (
-    <section id="tentang" className="page-section scroll-mt-20 py-10 sm:py-14">
-      <p className="text-sm font-bold uppercase tracking-widest text-blue-600">Tentang</p>
-      <div className="mt-4 grid gap-8 md:grid-cols-[1fr_1fr]">
-        <h2 className="text-3xl font-bold leading-tight text-stone-900 dark:text-stone-100">Membangun antarmuka yang jelas, cepat, dan mudah digunakan.</h2>
-        <div>
-          <p className="leading-7 text-stone-600 dark:text-stone-400">{profile.bio}</p>
-          <ul className="mt-6 flex flex-wrap gap-2" aria-label="Daftar skill">
+    <section id="tentang" className="page-section scroll-mt-20 py-12 sm:py-16">
+      <h2 className="text-3xl font-semibold tracking-[-0.03em] text-[var(--ink)] sm:text-4xl">Tentang</h2>
+      <div className="mt-6 grid gap-4 md:grid-cols-12">
+        <article className="rounded-[28px] border border-[var(--line)] bg-[var(--surface)] p-6 sm:p-8 md:col-span-8">
+          <p className="max-w-[65ch] whitespace-pre-line text-base leading-7 text-[var(--muted)] sm:text-lg sm:leading-8">{profile.bio}</p>
+        </article>
+        <aside className="rounded-[28px] bg-[var(--ink)] p-6 text-[var(--paper)] sm:p-8 md:col-span-4">
+          <h3 className="text-xl font-semibold tracking-[-0.02em]">Keahlian</h3>
+          <ul className="mt-5 flex flex-wrap gap-2" aria-label="Daftar skill">
             {skills.map((skill) => (
-              <li key={skill} className="rounded-full border border-blue-200 bg-blue-50 px-3 py-1.5 text-sm font-medium text-blue-700 dark:border-blue-900 dark:bg-blue-950 dark:text-blue-300">{skill}</li>
+              <li key={skill} className={`rounded-full border px-3 py-2 text-sm ${skill === 'Proteus' ? 'border-[var(--signal)] bg-[var(--signal)] text-[var(--ink)]' : 'border-[var(--paper)]/25 text-[var(--paper)]'}`}>
+                {skill}
+              </li>
             ))}
           </ul>
-        </div>
+        </aside>
       </div>
     </section>
   );

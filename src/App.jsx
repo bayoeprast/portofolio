@@ -8,16 +8,16 @@ import Footer from './components/Footer';
 
 function App() {
   return (
-    <div className="min-h-screen bg-[#FAFAF9] text-[#1C1917] dark:bg-[#0F1115] dark:text-[#E7E5E4]">
+    <div className="min-h-screen bg-[var(--paper)] text-[var(--ink)]">
       <Navbar />
-      <main className="mx-auto max-w-[1100px] px-5 sm:px-8">
+      <main className="mx-auto max-w-[1160px] px-5 sm:px-8">
         <Hero />
         <About />
         <Experience />
         <Certificates />
         <Contact />
       </main>
-      <div className="mx-auto max-w-[1100px] px-5 sm:px-8">
+      <div className="mx-auto max-w-[1160px] px-5 sm:px-8">
         <Footer />
       </div>
     </div>
