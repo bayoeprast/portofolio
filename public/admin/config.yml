@@ -1,0 +1,121 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
+backend:
+  name: github
+  repo: "[USERNAME/NAMA-REPO]"
+  branch: main
+
+media_folder: public/uploads
+public_folder: /uploads
+
+collections:
+  - name: portfolio
+    label: Portofolio
+    files:
+      - name: portfolio
+        label: Data Portofolio
+        file: src/data/portfolio.json
+        fields:
+          - label: Profil
+            name: profile
+            widget: object
+            fields:
+              - label: Nama
+                name: name
+                widget: string
+              - label: Headline
+                name: headline
+                widget: string
+              - label: Bio
+                name: bio
+                widget: text
+              - label: Foto
+                name: photo
+                widget: image
+              - label: Email
+                name: email
+                widget: string
+              - label: Tautan
+                name: links
+                widget: list
+                fields:
+                  - label: Nama Tautan
+                    name: label
+                    widget: string
+                  - label: URL
+                    name: url
+                    widget: string
+              - label: CV PDF
+                name: cv
+                widget: file
+              - label: WhatsApp
+                name: whatsapp
+                widget: string
+              - label: Terbuka untuk kerja
+                name: openToWork
+                widget: boolean
+
+          - label: Skill
+            name: skills
+            widget: list
+            field:
+              label: Skill
+              name: skill
+              widget: string
+
+          - label: Pengalaman
+            name: experiences
+            widget: list
+            fields:
+              - label: Perusahaan
+                name: company
+                widget: string
+              - label: Logo Perusahaan
+                name: logo
+                widget: image
+              - label: Posisi
+                name: role
+                widget: string
+              - label: Mulai
+                name: start
+                widget: string
+              - label: Selesai
+                name: end
+                widget: string
+              - label: Deskripsi
+                name: description
+                widget: text
+              - label: Poin pencapaian
+                name: highlights
+                widget: list
+                field:
+                  label: Poin
+                  name: highlight
+                  widget: string
+
+          - label: Sertifikat
+            name: certificates
+            widget: list
+            fields:
+              - label: Judul
+                name: title
+                widget: string
+              - label: Penerbit
+                name: issuer
+                widget: string
+              - label: Tanggal
+                name: date
+                widget: string
+              - label: Kategori
+                name: category
+                widget: string
+              - label: Gambar
+                name: image
+                widget: image
+              - label: URL Kredensial
+                name: credentialUrl
+                widget: string
+                required: false
+              - label: Unggulan
+                name: featured
+                widget: boolean

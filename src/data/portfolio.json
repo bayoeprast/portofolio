@@ -1,0 +1,124 @@
+{
+  "profile": {
+    "name": "[DUMMY] Nama Kamu",
+    "headline": "[DUMMY] Frontend Developer",
+    "bio": "[DUMMY] Ringkasan profil singkat yang akan menggambarkan keahlian dan nilai yang bisa diberikan.",
+    "photo": "/photo-dummy.svg",
+    "email": "dummy@example.com",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/"
+      }
+    ],
+    "cv": "/cv.pdf",
+    "whatsapp": "https://wa.me/6281234567890",
+    "openToWork": true
+  },
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Tailwind CSS",
+    "Git"
+  ],
+  "experiences": [
+    {
+      "company": "[DUMMY] Perusahaan Contoh",
+      "logo": "/logo-dummy.svg",
+      "role": "[DUMMY] Frontend Developer",
+      "start": "Jan 2024",
+      "end": "Sekarang",
+      "description": "[DUMMY] Mengembangkan antarmuka web yang responsif dan mudah digunakan.",
+      "highlights": [
+        "[DUMMY] Meningkatkan performa tampilan halaman",
+        "[DUMMY] Membangun komponen reusable"
+      ]
+    },
+    {
+      "company": "[DUMMY] Studio Digital",
+      "logo": "/logo-dummy.svg",
+      "role": "[DUMMY] UI Engineer",
+      "start": "Jun 2022",
+      "end": "Des 2023",
+      "description": "[DUMMY] Menerjemahkan desain menjadi pengalaman web yang konsisten lintas perangkat.",
+      "highlights": [
+        "[DUMMY] Menyusun 12 komponen antarmuka reusable",
+        "[DUMMY] Memperbaiki akurasi implementasi desain"
+      ]
+    },
+    {
+      "company": "[DUMMY] Laboratorium Teknologi",
+      "logo": "/logo-dummy.svg",
+      "role": "[DUMMY] Web Developer Intern",
+      "start": "Jan 2022",
+      "end": "Mei 2022",
+      "description": "[DUMMY] Membantu pengembangan halaman internal dan perbaikan aksesibilitas.",
+      "highlights": [
+        "[DUMMY] Membangun 5 halaman responsif",
+        "[DUMMY] Menyelesaikan temuan aksesibilitas dasar"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "title": "[DUMMY] Sertifikat Pengembangan Web",
+      "issuer": "[DUMMY] Penyedia Pelatihan",
+      "date": "2025",
+      "category": "Web",
+      "image": "/certificates/certificate-dummy.svg",
+      "credentialUrl": "",
+      "featured": true
+    },
+    {
+      "title": "[DUMMY] Sertifikat React Lanjutan",
+      "issuer": "[DUMMY] Akademi React",
+      "date": "2024",
+      "category": "Web",
+      "image": "/certificates/certificate-dummy.svg",
+      "credentialUrl": "",
+      "featured": true
+    },
+    {
+      "title": "[DUMMY] Sertifikat UI/UX Dasar",
+      "issuer": "[DUMMY] Sekolah Desain",
+      "date": "2024",
+      "category": "Desain",
+      "image": "/certificates/certificate-dummy.svg",
+      "credentialUrl": "",
+      "featured": false
+    },
+    {
+      "title": "[DUMMY] Sertifikat Design System",
+      "issuer": "[DUMMY] Komunitas Desain",
+      "date": "2023",
+      "category": "Desain",
+      "image": "/certificates/certificate-dummy.svg",
+      "credentialUrl": "",
+      "featured": false
+    },
+    {
+      "title": "[DUMMY] Sertifikat JavaScript",
+      "issuer": "[DUMMY] Institut Koding",
+      "date": "2023",
+      "category": "Programming",
+      "image": "/certificates/certificate-dummy.svg",
+      "credentialUrl": "",
+      "featured": false
+    },
+    {
+      "title": "[DUMMY] Sertifikat Git dan Kolaborasi",
+      "issuer": "[DUMMY] Akademi Developer",
+      "date": "2022",
+      "category": "Programming",
+      "image": "/certificates/certificate-dummy.svg",
+      "credentialUrl": "",
+      "featured": false
+    }
+  ]
+}
