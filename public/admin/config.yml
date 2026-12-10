@@ -2,7 +2,7 @@
 
 backend:
   name: github
-  repo: "[USERNAME/NAMA-REPO]"
+  repo: bayoeprast/portofolio
   branch: main
 
 media_folder: public/uploads
