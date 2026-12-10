@@ -7,12 +7,19 @@ function Certificates() {
   const categories = ['Semua', ...new Set(certificates.map((certificate) => certificate.category))];
   const [activeCategory, setActiveCategory] = useState('Semua');
   const [selected, setSelected] = useState(null);
-  const sortedCertificates = [...certificates].sort((a, b) =>
-    Number(Boolean(b.featured)) - Number(Boolean(a.featured)),
-  );
   const filtered = activeCategory === 'Semua'
-    ? sortedCertificates
-    : sortedCertificates.filter((certificate) => certificate.category === activeCategory);
+    ? certificates
+    : certificates.filter((certificate) => certificate.category === activeCategory);
+  const featuredCertificates = filtered.filter((certificate) => certificate.featured);
+  const regularCertificates = filtered.filter((certificate) => !certificate.featured);
+  const orderedCertificates = [];
+  for (let index = 0; index < Math.max(featuredCertificates.length, regularCertificates.length); index += 1) {
+    if (featuredCertificates[index]) orderedCertificates.push(featuredCertificates[index]);
+    if (regularCertificates[index]) orderedCertificates.push(regularCertificates[index]);
+  }
+  const desktopColumns = filtered.length <= 2 || filtered.every((certificate) => certificate.featured)
+    ? 'lg:grid-cols-2'
+    : 'lg:grid-cols-3';
 
   return (
     <section id="sertifikat" className="page-section scroll-mt-20 py-12 sm:py-16">
@@ -24,11 +31,11 @@ function Certificates() {
           </button>
         ))}
       </div>
-      <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
-        {filtered.map((certificate) => (
-          <button key={certificate.title} type="button" onClick={() => setSelected(certificate)} className={`overflow-hidden rounded-[20px] border border-[var(--line)] bg-[var(--surface)] text-left transition-colors hover:border-[var(--ink)] ${certificate.featured ? 'lg:col-span-2' : ''}`} aria-label={`Buka sertifikat ${certificate.title}`}>
-            <img src={certificate.image} alt={`Thumbnail sertifikat ${certificate.title}`} width="1200" height="850" loading="lazy" className={`w-full bg-[var(--line)] object-cover ${certificate.featured ? 'aspect-[16/7]' : 'aspect-[4/3]'}`} />
-            <div className="p-5">
+      <div className={`mt-6 grid grid-cols-1 gap-4 ${desktopColumns}`}>
+        {orderedCertificates.map((certificate) => (
+          <button key={certificate.title} type="button" onClick={() => setSelected(certificate)} className={`flex w-full flex-col overflow-hidden rounded-[20px] border border-[var(--line)] bg-[var(--surface)] text-left transition-colors hover:border-[var(--ink)] ${certificate.featured ? 'lg:col-span-2 lg:flex-row lg:items-center' : ''}`} aria-label={`Buka sertifikat ${certificate.title}`}>
+            <img src={certificate.image} alt={`Thumbnail sertifikat ${certificate.title}`} width="1200" height="850" loading="lazy" className={`h-[240px] w-full shrink-0 bg-[var(--line)] object-contain ${certificate.featured ? 'lg:h-[240px] lg:w-[44%]' : ''}`} />
+            <div className={`p-5 ${certificate.featured ? 'lg:flex lg:flex-1 lg:flex-col lg:justify-center' : ''}`}>
               <p className="text-sm text-[var(--muted)]">{certificate.category}</p>
               <h3 className="mt-2 font-medium text-[var(--ink)]">{certificate.title}</h3>
               <p className="mt-1 text-sm text-[var(--muted)]">{certificate.issuer}, {certificate.date}</p>

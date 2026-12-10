@@ -1,12 +1,11 @@
 import { ArrowRight, Download } from 'lucide-react';
 import portfolio from '../data/portfolio.json';
-import LogicGate from './LogicGate';
 
 const { profile } = portfolio;
 
 function Hero() {
   return (
-    <section id="beranda" className="hero-grid page-section grid gap-x-12 gap-y-10 py-12 sm:py-16 md:grid-cols-[minmax(0,1fr)_minmax(280px,0.72fr)] md:gap-y-14 md:py-24">
+    <section id="beranda" className="hero-grid page-section grid gap-x-12 gap-y-8 py-8 sm:py-12 md:grid-cols-[minmax(0,1fr)_minmax(280px,0.72fr)] md:py-16">
       <div className="min-w-0 self-center">
         <h1 className="max-w-[13ch] text-[clamp(2.75rem,7vw,6rem)] font-semibold leading-[0.95] tracking-[-0.04em] text-[var(--ink)]">
           {profile.name}
@@ -31,9 +30,6 @@ function Hero() {
         )}
       </div>
       <img src={profile.photo} alt={`Foto profil ${profile.name}`} width="600" height="750" loading="eager" className="mx-auto aspect-[4/5] w-full max-w-[380px] rounded-[32px] border border-[var(--line)] object-cover md:ml-auto" />
-      <div className="md:col-span-2">
-        <LogicGate />
-      </div>
     </section>
   );
 }
