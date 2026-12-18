@@ -12,7 +12,7 @@
       },
       {
         "label": "GitHub",
-        "url": "https://github.com/"
+        "url": "https://github.com/bayoeprast"
       }
     ],
     "cv": "/cv.pdf",
@@ -20,12 +20,12 @@
     "openToWork": false
   },
   "skills": [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "React",
-    "Tailwind CSS",
-    "Git"
+    "KiCad",
+    "EasyEda",
+    "Multisim",
+    "Proteus",
+    "MatLab",
+    "Microsoft Office"
   ],
   "experiences": [
     {
