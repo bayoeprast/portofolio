@@ -88,10 +88,12 @@ collections:
               - label: Poin pencapaian
                 name: highlights
                 widget: list
+                required: false
                 field:
                   label: Poin
                   name: highlight
                   widget: string
+                  required: false
 
           - label: Project
             name: projects
