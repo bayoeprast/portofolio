@@ -29,111 +29,34 @@
   ],
   "experiences": [
     {
-      "company": "[DUMMY] Perusahaan Contoh",
-      "logo": "/logo-dummy.svg",
-      "role": "[DUMMY] Frontend Developer",
-      "start": "Jan 2024",
-      "end": "Sekarang",
-      "description": "[DUMMY] Mengembangkan antarmuka web yang responsif dan mudah digunakan.",
+      "company": "PT CYBERNET DATA MULTIMEDIA",
+      "logo": "/uploads/images.jfif",
+      "role": "Junior Network Engineer",
+      "start": "Aug 2024",
+      "end": "Jun 2025",
+      "description": "-",
       "highlights": [
-        "[DUMMY] Meningkatkan performa tampilan halaman",
-        "[DUMMY] Membangun komponen reusable"
-      ]
-    },
-    {
-      "company": "[DUMMY] Studio Digital",
-      "logo": "/logo-dummy.svg",
-      "role": "[DUMMY] UI Engineer",
-      "start": "Jun 2022",
-      "end": "Des 2023",
-      "description": "[DUMMY] Menerjemahkan desain menjadi pengalaman web yang konsisten lintas perangkat.",
-      "highlights": [
-        "[DUMMY] Menyusun 12 komponen antarmuka reusable",
-        "[DUMMY] Memperbaiki akurasi implementasi desain"
-      ]
-    },
-    {
-      "company": "[DUMMY] Laboratorium Teknologi",
-      "logo": "/logo-dummy.svg",
-      "role": "[DUMMY] Web Developer Intern",
-      "start": "Jan 2022",
-      "end": "Mei 2022",
-      "description": "[DUMMY] Membantu pengembangan halaman internal dan perbaikan aksesibilitas.",
-      "highlights": [
-        "[DUMMY] Membangun 5 halaman responsif",
-        "[DUMMY] Menyelesaikan temuan aksesibilitas dasar"
+        "FTTH"
       ]
     }
   ],
   "projects": [
     {
-      "title": "[DUMMY] Simulasi Gerbang Logika & Sensor",
-      "category": "Simulasi Perangkat Keras",
-      "description": "[DUMMY] Rangkaian simulasi sistem digital berbasis gerbang logika dan integrasi sensor menggunakan Proteus dan Multisim.",
-      "image": "/certificates/certificate-dummy.svg",
-      "url": ""
-    },
-    {
-      "title": "[DUMMY] Web Portofolio Pribadi",
-      "category": "Pengembangan Web",
-      "description": "[DUMMY] Antarmuka portofolio statis responsif dengan mode terang/gelap dan manajemen konten berbasis Sveltia CMS.",
-      "image": "/certificates/certificate-dummy.svg",
-      "url": ""
+      "title": "DRAFTING FTTH KALISARI PERMAI",
+      "category": "Sistem Komunikasi Optik",
+      "description": "Two-stage FTTH design from STO/OLT to ONT: 1 ODC (1:4), 62 ODP (1:8), 496 homepasses. Mapped in Google Earth, drafted in AutoCAD, validated in OptiSystem with Rx -16.869 dBm at the ONT (threshold -28 dBm).",
+      "image": "/uploads/pasted-image-1797571639481.png",
+      "url": "https://lnkd.in/p/dGDBJA8n"
     }
   ],
   "certificates": [
     {
-      "title": "[DUMMY] Sertifikat Pengembangan Web",
-      "issuer": "[DUMMY] Penyedia Pelatihan",
-      "date": "2025",
-      "category": "Web",
-      "image": "/certificates/certificate-dummy.svg",
-      "credentialUrl": "",
-      "featured": true
-    },
-    {
-      "title": "[DUMMY] Sertifikat React Lanjutan",
-      "issuer": "[DUMMY] Akademi React",
-      "date": "2024",
-      "category": "Web",
-      "image": "/certificates/certificate-dummy.svg",
-      "credentialUrl": "",
-      "featured": true
-    },
-    {
-      "title": "[DUMMY] Sertifikat UI/UX Dasar",
-      "issuer": "[DUMMY] Sekolah Desain",
-      "date": "2024",
-      "category": "Desain",
-      "image": "/certificates/certificate-dummy.svg",
-      "credentialUrl": "",
-      "featured": false
-    },
-    {
-      "title": "[DUMMY] Sertifikat Design System",
-      "issuer": "[DUMMY] Komunitas Desain",
-      "date": "2023",
-      "category": "Desain",
-      "image": "/certificates/certificate-dummy.svg",
-      "credentialUrl": "",
-      "featured": false
-    },
-    {
-      "title": "[DUMMY] Sertifikat JavaScript",
-      "issuer": "[DUMMY] Institut Koding",
-      "date": "2023",
-      "category": "Programming",
-      "image": "/certificates/certificate-dummy.svg",
-      "credentialUrl": "",
-      "featured": false
-    },
-    {
-      "title": "[DUMMY] Sertifikat Git dan Kolaborasi",
-      "issuer": "[DUMMY] Akademi Developer",
-      "date": "2022",
-      "category": "Programming",
-      "image": "/certificates/certificate-dummy.svg",
-      "credentialUrl": "",
+      "title": "Intermediate Associate Network Administrator",
+      "issuer": "Pusat Pengembangan Talenta Digital",
+      "date": "25 Mei 2026 - 31 Desember 2026",
+      "category": "Keamanan Jaringan",
+      "image": "/uploads/screenshot-20261218-123024.webp",
+      "credentialUrl": "https://mapi.sdmdigital.id/get-file?path=output_signed/212-1441-12671/4e104b93-aa8a-48ce-8529-dc47d65c7651.pdf&disk=dts-storage-sertifikat",
       "featured": false
     }
   ]
