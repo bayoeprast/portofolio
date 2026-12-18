@@ -3,7 +3,7 @@
     "name": "Ananda Bayu Prastyo",
     "headline": "Telecommunication Engineering",
     "bio": "Telecommunication Eng. Student\nDigital Systems & Hardware Simulation Enthusiast.\nFocused on Logic Gates & Sensor Integration. \nTools: Proteus & Multisim",
-    "photo": "/uploads/Drafting FTTH KELOMPOK_20261202_154931_0000.png",
+    "photo": "/uploads/IMG-20251128-WA0019(1).jpg",
     "email": "anandabayuprastyo@gmail.com",
     "links": [
       {
@@ -20,22 +20,65 @@
     "openToWork": false
   },
   "skills": [
-    "Proteus",
-    "KiCad",
-    "EasyEda",
-    "Multisim"
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Tailwind CSS",
+    "Git"
   ],
   "experiences": [
     {
-      "company": "PT. Cybernet Data Multimedia",
-      "logo": "/uploads/CNDM.jfif",
-      "role": "Junior Network Engineer",
-      "start": "Agustus 2024",
-      "end": "Juni 2025",
-      "description": "-",
+      "company": "[DUMMY] Perusahaan Contoh",
+      "logo": "/logo-dummy.svg",
+      "role": "[DUMMY] Frontend Developer",
+      "start": "Jan 2024",
+      "end": "Sekarang",
+      "description": "[DUMMY] Mengembangkan antarmuka web yang responsif dan mudah digunakan.",
       "highlights": [
-        "-"
+        "[DUMMY] Meningkatkan performa tampilan halaman",
+        "[DUMMY] Membangun komponen reusable"
       ]
+    },
+    {
+      "company": "[DUMMY] Studio Digital",
+      "logo": "/logo-dummy.svg",
+      "role": "[DUMMY] UI Engineer",
+      "start": "Jun 2022",
+      "end": "Des 2023",
+      "description": "[DUMMY] Menerjemahkan desain menjadi pengalaman web yang konsisten lintas perangkat.",
+      "highlights": [
+        "[DUMMY] Menyusun 12 komponen antarmuka reusable",
+        "[DUMMY] Memperbaiki akurasi implementasi desain"
+      ]
+    },
+    {
+      "company": "[DUMMY] Laboratorium Teknologi",
+      "logo": "/logo-dummy.svg",
+      "role": "[DUMMY] Web Developer Intern",
+      "start": "Jan 2022",
+      "end": "Mei 2022",
+      "description": "[DUMMY] Membantu pengembangan halaman internal dan perbaikan aksesibilitas.",
+      "highlights": [
+        "[DUMMY] Membangun 5 halaman responsif",
+        "[DUMMY] Menyelesaikan temuan aksesibilitas dasar"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "[DUMMY] Simulasi Gerbang Logika & Sensor",
+      "category": "Simulasi Perangkat Keras",
+      "description": "[DUMMY] Rangkaian simulasi sistem digital berbasis gerbang logika dan integrasi sensor menggunakan Proteus dan Multisim.",
+      "image": "/certificates/certificate-dummy.svg",
+      "url": ""
+    },
+    {
+      "title": "[DUMMY] Web Portofolio Pribadi",
+      "category": "Pengembangan Web",
+      "description": "[DUMMY] Antarmuka portofolio statis responsif dengan mode terang/gelap dan manajemen konten berbasis Sveltia CMS.",
+      "image": "/certificates/certificate-dummy.svg",
+      "url": ""
     }
   ],
   "certificates": [
@@ -47,6 +90,51 @@
       "image": "/certificates/certificate-dummy.svg",
       "credentialUrl": "",
       "featured": true
+    },
+    {
+      "title": "[DUMMY] Sertifikat React Lanjutan",
+      "issuer": "[DUMMY] Akademi React",
+      "date": "2024",
+      "category": "Web",
+      "image": "/certificates/certificate-dummy.svg",
+      "credentialUrl": "",
+      "featured": true
+    },
+    {
+      "title": "[DUMMY] Sertifikat UI/UX Dasar",
+      "issuer": "[DUMMY] Sekolah Desain",
+      "date": "2024",
+      "category": "Desain",
+      "image": "/certificates/certificate-dummy.svg",
+      "credentialUrl": "",
+      "featured": false
+    },
+    {
+      "title": "[DUMMY] Sertifikat Design System",
+      "issuer": "[DUMMY] Komunitas Desain",
+      "date": "2023",
+      "category": "Desain",
+      "image": "/certificates/certificate-dummy.svg",
+      "credentialUrl": "",
+      "featured": false
+    },
+    {
+      "title": "[DUMMY] Sertifikat JavaScript",
+      "issuer": "[DUMMY] Institut Koding",
+      "date": "2023",
+      "category": "Programming",
+      "image": "/certificates/certificate-dummy.svg",
+      "credentialUrl": "",
+      "featured": false
+    },
+    {
+      "title": "[DUMMY] Sertifikat Git dan Kolaborasi",
+      "issuer": "[DUMMY] Akademi Developer",
+      "date": "2022",
+      "category": "Programming",
+      "image": "/certificates/certificate-dummy.svg",
+      "credentialUrl": "",
+      "featured": false
     }
   ]
 }

@@ -4,25 +4,52 @@ const { experiences } = portfolio;
 
 function Experience() {
   return (
-    <section id="pengalaman" className="page-section scroll-mt-20 py-12 sm:py-16">
-      <h2 className="text-3xl font-semibold tracking-[-0.03em] text-[var(--ink)] sm:text-4xl">Pengalaman</h2>
-      <div className="mt-8">
+    <section id="pengalaman" className="page-section scroll-mt-24 border-t border-[var(--line)] py-14 sm:py-20">
+      <div className="mb-10">
+        <p className="section-eyebrow">Pengalaman</p>
+        <h2 className="section-heading mt-2">Pengalaman kerja</h2>
+      </div>
+      <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         {experiences.map((experience) => (
-          <article key={`${experience.company}-${experience.start}`} className="grid gap-4 border-b border-[var(--line)] py-6 first:pt-0 sm:grid-cols-[140px_minmax(0,1fr)] sm:gap-8">
-            <p className="text-sm text-[var(--muted)]">{experience.start} – {experience.end}</p>
-            <div className="grid gap-4 sm:grid-cols-[40px_minmax(0,1fr)]">
-              <img src={experience.logo} alt={`Logo ${experience.company}`} width="40" height="40" loading="lazy" className="h-10 w-10 rounded-xl border border-[var(--line)] object-cover" />
-              <div className="min-w-0">
-                <h3 className="font-semibold text-[var(--ink)]">{experience.role}</h3>
-                <p className="mt-1 text-sm text-[var(--muted)]">{experience.company}</p>
-                <p className="mt-3 max-w-[65ch] leading-7 text-[var(--muted)]">{experience.description}</p>
-                <ul className="mt-3 list-disc space-y-1 pl-5 text-sm leading-6 text-[var(--muted)] marker:text-[var(--muted)]">
-                  {experience.highlights.map((highlight) => (
-                    <li key={highlight}>{highlight}</li>
-                  ))}
-                </ul>
+          <article
+            key={`${experience.company}-${experience.start}`}
+            className="flex flex-col rounded-[12px] border border-[var(--line)] bg-[var(--surface)] p-6 shadow-xs transition-colors hover:border-[var(--accent-text)]/40"
+          >
+            <div className="flex items-start gap-4">
+              <img
+                src={experience.logo}
+                alt={`Logo ${experience.company}`}
+                width="48"
+                height="48"
+                loading="lazy"
+                className="h-12 w-12 shrink-0 rounded-[10px] border border-[var(--line)] bg-[var(--paper)] object-contain p-1.5"
+              />
+              <div className="min-w-0 flex-1">
+                <p className="text-xs font-semibold text-[var(--accent-text)]">
+                  {experience.start} – {experience.end}
+                </p>
+                <h3 className="mt-1 text-lg font-bold tracking-tight text-[var(--ink)]">
+                  {experience.role}
+                </h3>
+                <p className="mt-0.5 text-sm font-medium text-[var(--muted)]">{experience.company}</p>
               </div>
             </div>
+            <p className="mt-4 text-sm leading-6 text-[var(--muted)] sm:text-base sm:leading-7">
+              {experience.description}
+            </p>
+            {experience.highlights?.length > 0 && (
+              <ul className="mt-4 space-y-2 border-t border-[var(--line)] pt-4 text-sm leading-6 text-[var(--muted)]">
+                {experience.highlights.map((highlight) => (
+                  <li key={highlight} className="flex gap-2.5">
+                    <span
+                      aria-hidden="true"
+                      className="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent-text)]"
+                    />
+                    <span>{highlight}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
           </article>
         ))}
       </div>

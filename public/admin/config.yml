@@ -93,6 +93,28 @@ collections:
                   name: highlight
                   widget: string
 
+          - label: Project
+            name: projects
+            widget: list
+            fields:
+              - label: Judul
+                name: title
+                widget: string
+              - label: Kategori
+                name: category
+                widget: string
+                required: false
+              - label: Deskripsi
+                name: description
+                widget: text
+              - label: Gambar
+                name: image
+                widget: image
+              - label: URL Project
+                name: url
+                widget: string
+                required: false
+
           - label: Sertifikat
             name: certificates
             widget: list
