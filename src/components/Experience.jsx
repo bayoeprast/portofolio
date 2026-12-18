@@ -26,15 +26,15 @@ function Experience() {
               onClick={() => setSelectedIndex(isSelected ? null : index)}
               aria-pressed={isSelected}
               aria-label={`Lihat pengalaman di ${experience.company}`}
-              className="group flex h-20 w-40 cursor-pointer items-center justify-center rounded-[8px] p-2 transition duration-200 sm:h-24 sm:w-48"
+              className="group flex h-24 w-52 cursor-pointer items-center justify-center rounded-[8px] p-2 transition duration-200 sm:h-28 sm:w-64"
             >
               <img
                 src={experience.logo}
                 alt={`Logo ${experience.company}`}
-                width="192"
-                height="96"
+                width="256"
+                height="112"
                 loading="lazy"
-                className={`h-full w-full object-contain transition duration-200 ${isSelected ? 'grayscale-0 opacity-100' : 'grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100'}`}
+                className={`h-full w-full object-contain transition duration-200 dark:drop-shadow-[0_0_2px_rgba(255,255,255,0.5)] ${isSelected ? 'grayscale-0 opacity-100' : 'grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100'}`}
               />
             </button>
           );
